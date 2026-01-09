@@ -19,15 +19,15 @@ This project focuses on **program synthesis and automation**, not machine learni
 
 ## Project Structure
 
-LLM-Based Code Synthesis Engine/
-│
-├── .venv/ # Virtual environment
-├── Salary.csv # Sample dataset (optional)
-├── Program_requirements.json # System-level configuration
-├── question_requirements.json # Problem definition input
-├── main.pyw # Core logic (background execution)
-├── Run.bat # One-click execution trigger
-└── README.md # Documentation
+LLM-Based Code Synthesis Engine/<br>
+│<br>
+├── .venv/ # Virtual environment<br>
+├── Salary.csv # Sample dataset (optional)<br>
+├── Program_requirements.json # System-level configuration<br>
+├── question_requirements.json # Problem definition input<br>
+├── main.pyw # Core logic (background execution)<br>
+├── Run.bat # One-click execution trigger<br>
+└── README.md # Documentation<br>
 
 ---
 
