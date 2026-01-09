@@ -1,0 +1,5 @@
+{
+  "question": "Required: Type your question here. Include 'inbuilt' word in the question for program to understand that the code should be given using inbuilt dataset.",
+  "file_path": "Optional: Paste your dataset path here, type extra / for every / in the path. If you are using inbuilt dataset, leave this blank.",
+  "file_name": "Optional: Paste your dataset name for more convenience."
+}
